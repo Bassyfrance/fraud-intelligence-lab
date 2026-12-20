@@ -1,0 +1,20 @@
+{
+  "figures/balance_diagnostic.png": "fa075f9557877970f18faa808bef1b8b3aa12a35f067fad4be205be331c1fb3b",
+  "figures/baseline_comparison.png": "7e6905c2a994f806ea51cc4a65357ae7bdede7c5281627c00efd508481a4a681",
+  "figures/champion_performance.png": "76927fc169c8ad67f26303b0e2ab77dbd4da83e01866ea23f8a15fd331873981",
+  "figures/exact_10m_sensitivity.png": "f435b3dc8032d73204ae86e07d4e57d29e6ad93c5bf9974dba97429c5729e212",
+  "figures/failure_diagnosis.png": "489ba972282d113dfc9b92d044c99f40a63cfea2b30e1c3776841c4dc1ccecbe",
+  "figures/global_shap.png": "c623da76f1a6160044a148462e824d76a6db0e55ce8616bfc334d688021b5bae",
+  "figures/historical_pairing.png": "5d25cfecada3ecd5a8467525bf45d8bc11f3cdacd135f08fea659a0fb38d947e",
+  "figures/temporal_profile.png": "92a6f7d6f9c85365b0449db76a66a617420921415e579f4025dea029e64c9afa",
+  "reports/ap_confidence_intervals.csv": "f1dca121e7f37a6dfac795ee5166de16370a325cbc1126f831e9d21cd02e1821",
+  "reports/audit_integrity.csv": "9d18e458b92eade9788cc13d3473edc9f07cac682d394179600fd3aa73af6557",
+  "reports/balance_diagnostics.csv": "f1daa741969395e3a89f88ff5aeb027f964ef9a7d6d164154b5c31a3c2cffd7f",
+  "reports/baseline_metrics.csv": "4ce31c25f6afdbb8f9214e201cac81d021b40f762bf80b85cdcfe0b9f349ff79",
+  "reports/exact10m_sensitivity.csv": "d187ee7b9535ea23563f84ada546e048ad50229818a08662fbd798ee79a39fbd",
+  "reports/failure_by_amount_type.csv": "c4a30036ea9fd68d7e9d4ad908c13d7a42b0f1c17d96d011c49bd179ec7dff4c",
+  "reports/global_shap_importance.csv": "4981fa9bf32d27259b5e9fef3344034b58feceb5d74ef4be8ab0fef630411ba6",
+  "reports/historical_pairing_coverage.csv": "5a40bcc75ec8b9a855d3a4d3b359b8ca1d08215d6d8910f9cc9d20153fb71897",
+  "reports/partition_distribution.csv": "38cd17dcc796bd81556a44e6202da6f6166d7fb7f75db742bc93273eb6e8c6ab",
+  "tests/synthetic_inference_fixture.csv": "69f7057747fed85a0bf1b4b9218c993b6c573a021c7583e176465e5822f8b01d"
+}
