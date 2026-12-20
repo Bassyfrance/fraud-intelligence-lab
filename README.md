@@ -187,7 +187,7 @@ The tested pairing features were rejected rather than exploiting unverifiable or
 | 2 — Baseline evaluation | `stage2_v1_0` | Reviewed and locked |
 | 3A — Explainability | `stage3a_shap_v1_0` | Reviewed and locked |
 | 3B-I — Pairing audit | `stage3b_pairing_audit_v1_0` | Reviewed and locked |
-| 3B-II — Historical feature availability | — | Investigation only authorised |
+| 3B-II — Historical feature availability | — | Not started (optional) |
 
 Reviews completed on 19 December 2026. Source fingerprints, versioned checkpoints, environment records and human approval gates support reproducibility. The evaluated models and thresholds remain frozen.
 
@@ -257,3 +257,32 @@ Developed with AI-assisted coding and human-reviewed experimental decisions.
 **Author:** Basil Nwozaku · [LinkedIn](https://www.linkedin.com/in/nwozaku-basil-890698251) · [GitHub](https://github.com/Bassyfrance)
 
 *Independent technical portfolio project. Reviewed results as of 19 December 2026.*
+
+## Repository contents
+
+| Path | Purpose |
+| --- | --- |
+| `pipeline/` | Actual historical audit, split, baseline training, holdout scoring, bootstrap, TreeSHAP and pairing source |
+| `notebooks/` | Five aggregate-only results viewers with rendered outputs |
+| `src/` | Frozen-model inference utilities |
+| `tests/` | Artificial-data pipeline and inference regression tests |
+| `models/` | Portable frozen model and decision contract |
+| `reports/` | Public aggregate evidence |
+| `figures/` | Publication figures |
+
+### Computational reproduction
+
+The historical v1 analysis was reproduced in a separate environment on
+20 December 2026. All 14 pipeline software tests passed; the validation-selected
+champion, its frozen decisions, confidence intervals, sensitivity conclusions,
+SHAP evidence and negative pairing result were preserved. A random-forest
+stress-test ranking discrepancy below 5e-9 was documented and accepted
+without changing the original 1e-12 numerical acceptance tolerance.
+See [REPRODUCIBILITY.md](REPRODUCIBILITY.md) for commands, the exception and the
+distinction between public source regeneration and private exact-evidence
+verification. Some historical CLI gates require withheld private reference
+records; the results-viewer notebooks are not a substitute for the pipeline.
+
+The original project code is MIT-licensed; PaySim is not included and remains
+subject to its own dataset terms.
+
