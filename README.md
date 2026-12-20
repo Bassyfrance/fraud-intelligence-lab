@@ -1,4 +1,13 @@
 # Fraud Intelligence Lab
+
+[![Live Dashboard](https://img.shields.io/badge/Streamlit-Live_Dashboard-FF4B4B)](https://fraud-intelligence-lab.streamlit.app/)
+
+**[Launch the interactive Fraud Intelligence Lab](https://fraud-intelligence-lab.streamlit.app/)**
+
+Explore the frozen model, transaction scoring, native TreeSHAP explanations,
+chronological evaluation and data integrity diagnostics.
+Synthetic PaySim research demonstration; not a production fraud system.
+
 ### Leakage-aware fraud detection on 6.36 million synthetic transactions
 
 **Basil Nwozaku** · [LinkedIn](https://www.linkedin.com/in/nwozaku-basil-890698251) · [GitHub](https://github.com/Bassyfrance)
