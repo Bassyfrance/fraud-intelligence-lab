@@ -216,7 +216,7 @@ The five public notebooks in `notebooks/` can be opened from the repository root
 
 The raw dataset, original internal notebooks, row-level predictions and private checkpoint directories are not distributed.
 
-A completely fresh external dependency installation has not yet been independently validated.
+**Independent Windows validation (20 December 2026):** The repository was freshly cloned from GitHub and tested in an isolated Python 3.13.17 virtual environment. All pinned direct dependencies installed successfully, and the dependency consistency check passed. All 18 automated prediction tests and all 10 notebook execution tests passed, independently repeating the original Colab software checks. Exact synthetic regression scores and decisions, the frozen model fingerprint and repository integrity were preserved. No model retraining or holdout rescoring was performed. The Python patch version differs from the original Python 3.13.18 environment. These results establish compatibility under the tested configuration, not universal deployment readiness.
 
 ### Example: artificial transaction assessment
 
