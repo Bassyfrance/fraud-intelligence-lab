@@ -1,0 +1,69 @@
+{
+  "description": "Stage 0 publication-quality figure regeneration",
+  "source_temporal_sha256": "157b725c4449069d218fe131d99a06bbb2dcb13d87e68dd8eea7e547f9705859",
+  "source_balance_sha256": "a4ceb2a23b4578702697e33967ce368c3e46b97386c027e8e561744744637156",
+  "source_dataset_sha256": "16910f90577b0d981bf8ff289714510bb89bc71bff7d3f220f024e287e4eea6b",
+  "source_audit_revision": "stage0_v1_3",
+  "reviewed_policy_revision": "stage0_v1_4",
+  "figure_formats": [
+    "PNG",
+    "SVG",
+    "PDF"
+  ],
+  "png_dpi": 300,
+  "raw_data_loaded": false,
+  "audit_rerun": false,
+  "statistics_modified": false,
+  "model_retrained": false,
+  "holdout_rescored": false,
+  "outputs": [
+    {
+      "figure": "temporal_profile.png",
+      "format": "PNG",
+      "width": 3600,
+      "height": 2700,
+      "recorded_dpi": 300,
+      "sha256": "92a6f7d6f9c85365b0449db76a66a617420921415e579f4025dea029e64c9afa"
+    },
+    {
+      "figure": "temporal_profile.svg",
+      "format": "SVG",
+      "width": null,
+      "height": null,
+      "recorded_dpi": null,
+      "sha256": "6e2ed8ee13c014a7a5f88bb9020b041c058a836088daecee6d0a9f3cda8759fb"
+    },
+    {
+      "figure": "temporal_profile.pdf",
+      "format": "PDF",
+      "width": null,
+      "height": null,
+      "recorded_dpi": null,
+      "sha256": "321553596d92361a0b478fb94afec85eaa27e961d2b37bb479b29b986dec1633"
+    },
+    {
+      "figure": "balance_diagnostic.png",
+      "format": "PNG",
+      "width": 3300,
+      "height": 1800,
+      "recorded_dpi": 300,
+      "sha256": "fa075f9557877970f18faa808bef1b8b3aa12a35f067fad4be205be331c1fb3b"
+    },
+    {
+      "figure": "balance_diagnostic.svg",
+      "format": "SVG",
+      "width": null,
+      "height": null,
+      "recorded_dpi": null,
+      "sha256": "93697f0df7fabd510301524cb5604089b1080cb8fb7a849cde3fe91122037916"
+    },
+    {
+      "figure": "balance_diagnostic.pdf",
+      "format": "PDF",
+      "width": null,
+      "height": null,
+      "recorded_dpi": null,
+      "sha256": "2cb2f07ddd480f10a36846ee77d087a2f0963553ba17011d4b1205a9b529ec71"
+    }
+  ]
+}

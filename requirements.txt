@@ -1,0 +1,14 @@
+# Fraud Intelligence Lab — direct dependency pins from the tested runtime.
+# Not a complete transitive dependency lock.
+
+numpy==2.4.6
+pandas==2.2.3
+scikit-learn==1.6.1
+scipy==1.16.3
+joblib==1.6.0
+xgboost==3.4.1
+matplotlib==3.10.0
+ipython==7.34.0
+ipykernel==6.17.1
+nbformat==5.11.1
+nbclient==0.10.4

@@ -1,0 +1,2 @@
+rows,columns,fraud,legitimate,fraud_prevalence_pct,missing_values,exact_duplicate_rows,negative_amounts,zero_amounts,step_min,step_max
+6362620,11,8213,6354407,0.12908204481801522,0,0,0,16,1,743

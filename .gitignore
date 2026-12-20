@@ -1,0 +1,59 @@
+# Python and notebook runtime files
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+*.ipynb.bak
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Confidential or private project material
+NOTES.md
+private/
+_private*/
+p1_private_review*/
+checkpoints/
+publication_review/
+
+# Raw data and row-level records
+data/
+raw/
+*.parquet
+*.feather
+*.pkl
+*.pickle
+*.joblib
+*_scores.csv
+*_metadata.csv
+
+# Credentials
+.env
+.env.*
+!.env.example
+secrets.toml
+.streamlit/secrets.toml
+*.pem
+*.key
+credentials.json
+service_account.json
+
+# Archives and temporary files
+*.zip
+*.tar.gz
+*.partial
+*.tmp
+*.bak
+
+# Editors and build files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+build/
+dist/

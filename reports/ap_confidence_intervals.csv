@@ -1,0 +1,3 @@
+partition,model,average_precision,ci_lower,ci_upper,valid_replications,requested_replications,resampling_unit
+test,B4_xgboost,0.1879935971559428,0.159422403143521,0.2144740629851053,1000,1000,simulation_hour
+stress_test,B4_xgboost,0.3037918643075836,0.2754138777321623,0.339897603169173,1000,1000,simulation_hour

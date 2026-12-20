@@ -1,0 +1,42 @@
+{
+  "project": "Fraud Intelligence Lab",
+  "release": "v1",
+  "verified_python_version": "3.13.18",
+  "verified_direct_dependencies": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.6.1",
+    "scipy": "1.16.3",
+    "joblib": "1.6.0",
+    "xgboost": "3.4.1",
+    "matplotlib": "3.10.0",
+    "ipython": "7.34.0",
+    "ipykernel": "6.17.1",
+    "nbformat": "5.11.1",
+    "nbclient": "0.10.4"
+  },
+  "training_environment": {
+    "python": "3.13.18",
+    "pandas": "2.2.3",
+    "numpy": "2.4.6",
+    "sklearn": "1.6.1",
+    "joblib": "1.6.0",
+    "xgboost": "3.4.1"
+  },
+  "public_notebook_execution_tests_passed": 10,
+  "prediction_software_tests_passed": 18,
+  "synthetic_regression_cases": 24,
+  "expanded_model_equivalence_cases": 9098,
+  "native_model_sha256": "27bfd8d7b71c54e1bfcc6d5947d010c74de9bb2e2f46ee64bdb45f56ab6d4b96",
+  "frozen_threshold": 0.9889674782752991,
+  "transitive_dependency_lock_created": false,
+  "clean_external_installation_verified": false,
+  "streamlit_deployment_verified": false,
+  "notes": [
+    "Direct dependencies were pinned from the tested runtime.",
+    "Public notebooks analyse frozen aggregate evidence.",
+    "No training or holdout rescoring is needed to reproduce the public analyses.",
+    "A fresh external installation must be tested separately.",
+    "Streamlit dependencies will be added after dashboard testing."
+  ]
+}
