@@ -309,3 +309,9 @@ API regression suites and the container. This is continuous integration, not
 continuous deployment. See [API_GUIDE.md](API_GUIDE.md) for setup, examples,
 limitations and the synthetic-data-only privacy policy. The Streamlit dashboard
 remains independent. No original experimental artefacts or model are changed.
+
+## Related portfolio project
+
+[Credit Risk Intelligence Lab](https://github.com/Bassyfrance/credit-risk-intelligence-lab) · [live app](https://credit-risk-intelligence-lab.streamlit.app/)
+
+An independent historical credit card default modelling project comparing a points scorecard and XGBoost, with calibration, explainability and fairness audits. Research only; neither model is endorsed for operational lending.
