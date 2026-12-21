@@ -1,0 +1,14 @@
+**
+!api/
+!api/__init__.py
+!api/main.py
+!api/schemas.py
+!api/monitoring.py
+!api/requirements.txt
+!src/
+!src/__init__.py
+!src/prediction.py
+!models/
+!models/xgboost_v1.json
+!models/model_metadata.json
+!Dockerfile

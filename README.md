@@ -295,3 +295,17 @@ records; the results-viewer notebooks are not a substitute for the pipeline.
 The original project code is MIT-licensed; PaySim is not included and remains
 subject to its own dataset terms.
 
+
+
+## Versioned inference API (P3)
+
+[![API CI](https://github.com/Bassyfrance/fraud-intelligence-lab/actions/workflows/api-ci.yml/badge.svg)](https://github.com/Bassyfrance/fraud-intelligence-lab/actions/workflows/api-ci.yml)
+
+The optional FastAPI service exposes versioned single and batch inference, model
+metadata, health/readiness and privacy-preserving aggregate metrics. Startup
+requires the original frozen model fingerprint and metadata to match. The
+Dockerfile runs as a non-root user; API CI checks the original prediction and
+API regression suites and the container. This is continuous integration, not
+continuous deployment. See [API_GUIDE.md](API_GUIDE.md) for setup, examples,
+limitations and the synthetic-data-only privacy policy. The Streamlit dashboard
+remains independent. No original experimental artefacts or model are changed.

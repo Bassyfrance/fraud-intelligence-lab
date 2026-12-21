@@ -1,0 +1,64 @@
+name: API CI
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  inference-tests:
+    runs-on: ubuntu-latest
+    env:
+      OMP_NUM_THREADS: "1"
+      OPENBLAS_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: |
+            api/requirements.txt
+            api/requirements-dev.txt
+      - run: python -m pip install -r api/requirements-dev.txt
+      - run: python -m pip check
+      - run: python -m ruff check --isolated api tests/test_api.py
+      - run: python -m pytest -q tests/test_prediction.py tests/test_api.py
+      - name: Build container
+        run: docker build -t fraud-intelligence-api:ci .
+      - name: Container startup and inference smoke test
+        shell: bash
+        run: |
+          set -euo pipefail
+          docker run -d --name fraud-api-ci -p 127.0.0.1:8000:8000 fraud-intelligence-api:ci
+          trap 'docker logs fraud-api-ci; docker rm -f fraud-api-ci' EXIT
+          for attempt in $(seq 1 90); do
+            if [ "$(docker inspect --format='{{.State.Health.Status}}' fraud-api-ci)" = healthy ]; then
+              break
+            fi
+            sleep 2
+          done
+          test "$(docker inspect --format='{{.State.Health.Status}}' fraud-api-ci)" = healthy
+          test "$(docker exec fraud-api-ci id -u)" = 10001
+          python - <<'PY'
+          import pandas as pd
+          import hashlib
+          import httpx
+
+          fixture = pd.read_csv("tests/synthetic_inference_fixture.csv", float_precision="round_trip")
+          info = httpx.get("http://127.0.0.1:8000/v1/model-info").raise_for_status().json()
+          assert info["model_sha256"] == hashlib.sha256(
+              open("models/xgboost_v1.json", "rb").read()
+          ).hexdigest()
+          result = httpx.post(
+              "http://127.0.0.1:8000/v1/predict-batch",
+              json={"transactions": fixture[["type", "amount"]].to_dict("records")},
+          ).raise_for_status().json()
+          assert result["predictions"] == [
+              {"score": row.model_score, "alert": bool(row.alert)}
+              for row in fixture.itertuples()
+          ]
+          print("Container: exact fixture results and verified model identity.")
+          PY
